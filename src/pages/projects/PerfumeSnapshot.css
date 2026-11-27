@@ -1,0 +1,44 @@
+/* Original 1440-unit artboard, with one composition for the project snapshot. */
+[data-node-id="58:3"] {
+  --margin: 74px;
+  --ink: #c0efbf;
+}
+[data-node-id="58:3"] [data-node-id="58:8"] {
+  left: var(--margin); top: 356px; width: 395px; height: auto;
+  font-size: 68px; letter-spacing: -.035em;
+}
+[data-node-id="58:3"] [data-node-id="58:9"] {
+  left: 78px; top: 435px; font-size: 25px; width: 380px;
+}
+[data-node-id="58:3"] [data-node-id="58:10"] {
+  left: 78px; top: 504px; width: 352px; font-size: 17px; text-wrap: pretty;
+}
+[data-node-id="58:3"] [data-node-id="314:1144"] {
+  left: 545px; top: 160px; width: 349px; height: 756px;
+  transform: none;
+}
+[data-node-id="314:1144"] img {
+  object-fit: contain; width: 100%; height: 100%;
+  filter: drop-shadow(10px 16px 12px rgb(42 25 12 / .22));
+}
+[data-node-id="58:3"] [data-node-id="58:26"] {
+  left: 1006px; top: 713px; width: 230px; height: 1px;
+  background: rgb(192 239 191 / .45);
+}
+[data-node-id="58:3"] :is([data-node-id="58:27"],[data-node-id="58:28"]) {
+  width: 240px; height: auto; color: var(--ink);
+}
+[data-node-id="58:3"] [data-node-id="58:27"] {left: 1006px; top: 731px; font-size: 12px}
+[data-node-id="58:3"] [data-node-id="58:28"] {left: 1006px; top: 762px; font-size: 15px}
+button[aria-label="点击观看完整demo"] {left: 74px; top: 641px; width: auto; height: 44px; padding: 0 4px; gap: 9px; border: 0; background: transparent; color: #c0efbf}
+[data-node-id="58:3"] [data-node-id="58:21"] {left: 1006px; top: 535px}
+[data-node-id="58:3"] [data-node-id="58:22"] {left: 1006px; top: 567px; width: 238px; font-size: 23px; text-wrap: balance}
+[data-node-id="58:3"] [data-node-id="58:11"] {left: 78px; top: 944px; width: 1280px}
+[data-node-id="58:3"] [data-node-id="58:20"] {display:none}
+[data-node-id="58:3"] :is([data-node-id="58:12"],[data-node-id="58:14"],[data-node-id="58:18"]) {top: 958px}
+[data-node-id="58:3"] :is([data-node-id="58:13"],[data-node-id="58:15"],[data-node-id="58:19"]) {top: 979px; height:auto; font-size: 16px}
+[data-node-id="58:3"] :is([data-node-id="58:12"],[data-node-id="58:13"]) {left:78px; width:285px}
+[data-node-id="58:3"] :is([data-node-id="58:14"],[data-node-id="58:15"]) {left:420px; width:290px}
+[data-node-id="58:3"] :is([data-node-id="58:18"],[data-node-id="58:19"]) {left:800px; width:540px}
+
+button[aria-label="点击观看完整demo"]:hover {text-decoration: underline; text-underline-offset: 5px}

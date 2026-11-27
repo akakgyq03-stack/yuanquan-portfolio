@@ -1,3 +1,4 @@
+import './PerfumeSnapshot.css'
 import PerfumeCanvas from '../../figma/generated/PerfumeCanvas'
 import { ResponsiveArtboard } from '../../figma/ResponsiveArtboard'
 import { CanvasAnchors, CanvasProjectLayout } from './CanvasProjectLayout'

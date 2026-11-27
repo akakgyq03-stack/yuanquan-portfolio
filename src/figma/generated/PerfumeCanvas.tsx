@@ -1,6 +1,5 @@
 import { assetSrc } from '../assetSrc'
 
-const imgImage416 = assetSrc('58:2', 'imgImage416');
 const imgImage18 = assetSrc('58:2', 'imgImage18');
 const imgXhsEmotionalScene = assetSrc('58:2', 'imgXhsEmotionalScene');
 const imgXhsConceptLanguage = assetSrc('58:2', 'imgXhsConceptLanguage');
@@ -71,7 +70,7 @@ export default function PortfolioPerfumeLabRedesignProjectSnapshotOpportunity() 
           Concept image · scent profile · character archive
         </p>
         <div className="absolute h-[539px] left-[741px] top-[242px] w-[627px]" data-node-id="314:1144" data-name="image 416">
-          <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage416} />
+          <img alt="0042 号香设卡封面，灰绿色档案纸上的米白信封与香水肖像" className="absolute inset-0 max-w-none pointer-events-none size-full" src="/assets/media/verdant-cocoon-0042.webp" />
         </div>
         <div className="absolute content-stretch flex h-[60px] items-start left-[72px] top-[7px] w-[1296px]" data-node-id="502:466" data-name="PERFUME LAB / Directory Axis">
           <div className="content-stretch flex flex-col gap-[9px] h-[60px] items-center justify-center pt-[9px] relative shrink-0 w-[162px]" data-node-id="502:467" data-name="Directory / 01 项目概览">
