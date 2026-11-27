@@ -1,4 +1,8 @@
+import { useLayoutEffect } from 'react'
+import { prepareReadingLayout } from './perfumeReading'
+import { enablePerfumeHover } from './perfumeHover'
 import './PerfumeSnapshot.css'
+import './PerfumeReading.css'
 import PerfumeCanvas from '../../figma/generated/PerfumeCanvas'
 import { ResponsiveArtboard } from '../../figma/ResponsiveArtboard'
 import { CanvasAnchors, CanvasProjectLayout } from './CanvasProjectLayout'
@@ -12,6 +16,13 @@ const directory = [
 ]
 
 export default function PerfumePage() {
+  useLayoutEffect(() => {
+    const board = document.querySelector<HTMLElement>('[data-node-id="58:2"]')
+    if (!board) return
+    const stopLayout = prepareReadingLayout(board)
+    const stopHover = enablePerfumeHover()
+    return () => { stopLayout(); stopHover() }
+  }, [])
   return (
     <CanvasProjectLayout directory={directory} projectId="perfume-lab">
       <ResponsiveArtboard height={11476} label="香迹档案" width={1440}>
